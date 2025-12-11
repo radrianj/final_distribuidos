@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Centro de Mando UTP</title>
+    <script type="text/javascript" src="https://unpkg.com/vis-network/standalone/umd/vis-network.min.js"></script>
+    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Share+Tech+Mono&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo-area">
+            <h1>[D] PROYECTO UTP</h1>
+            <span class="subtitle">SISTEMA DE DEFENSA DISTRIBUIDA</span>
+        </div>
+        <div id="connection-status" class="status-offline">OFFLINE</div>
+    </header>
+
+    <div class="dashboard-grid">
+        <section class="panel map-panel">
+            <div class="panel-header">
+                <h2>[w] Topología Táctica (Live)</h2>
+                <span class="badge">VISUALIZACIÓN ACTIVA</span>
+            </div>
+            <div id="network-viz"></div>
+        </section>
+
+        <section class="panel logs-panel">
+            <h2> Bitácora de Eventos</h2>
+            <ul id="messages" class="terminal-logs"></ul>
+        </section>
+    </div>
+
+    <section class="panel queue-panel">
+        <h2> Pipeline de Sección Crítica (Mutex Queue)</h2>
+        <div id="mutex-queue-track" class="queue-track">
+            <div class="empty-state">Esperando datos...</div>
+        </div>
+    </section>
+
+    <section class="panel sensors-panel">
+        <h2> Matriz de Sensores (Telemetría & Vectores)</h2>
+        <div id="sensor-grid"></div>
+    </section>
+
+    <div id="node-control-panel" class="control-panel hidden">
+        <div class="panel-header">
+            <h3 id="cp-title">SENSOR-00X</h3>
+            <button onclick="closeControlPanel()" class="close-btn">×</button>
+        </div>
+        <div class="panel-body">
+            <div class="stat-box">
+                <label>Rol Actual:</label>
+                <span id="cp-role">SEGUIDOR</span>
+            </div>
+            <div class="stat-box">
+                <label>Estado:</label>
+                <span id="cp-status">ONLINE</span>
+            </div>
+            <hr>
+            <div class="chaos-controls">
+                <h4>[CHAOS] INYECCIÓN DE FALLOS</h4>
+                <p>Simular caída del nodo para forzar elección.</p>
+                <div class="btn-group">
+                    <button id="btn-kill" class="btn-danger" onclick="sendChaos('KILL')">[-] MATAR NODO</button>
+                    <button id="btn-revive" class="btn-success" onclick="sendChaos('REVIVE')">[+] REVIVIR</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
