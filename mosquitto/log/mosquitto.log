@@ -3664,3 +3664,530 @@
 1765392549: New client connected from ::ffff:192.168.65.1:48912 as utp_ops_a20aa8 (p2, c1, k60).
 1765394311: Saving in-memory database to /mosquitto/data//mosquitto.db.
 1765396112: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765497347: mosquitto version 2.0.22 starting
+1765497347: Config loaded from /mosquitto/config/mosquitto.conf.
+1765497347: Opening ipv4 listen socket on port 1883.
+1765497347: Opening ipv6 listen socket on port 1883.
+1765497347: Opening websockets listen socket on port 9001.
+1765497347: mosquitto version 2.0.22 running
+1765497350: New connection from 172.18.0.6:45626 on port 1883.
+1765497350: New connection from 172.18.0.5:46838 on port 1883.
+1765497350: New client connected from 172.18.0.6:45626 as mqttjs_bc074b85 (p2, c1, k60).
+1765497350: New client connected from 172.18.0.5:46838 as persistence_sub_ce7d30 (p2, c1, k60).
+1765497350: New connection from 172.18.0.4:54358 on port 1883.
+1765497350: New client connected from 172.18.0.4:54358 as unicast_sensor-001_38aa61 (p2, c1, k60).
+1765497350: New connection from 172.18.0.7:44848 on port 1883.
+1765497350: New client connected from 172.18.0.7:44848 as mqttjs_94f8df9b (p2, c1, k60).
+1765497350: New connection from 172.18.0.8:34960 on port 1883.
+1765497350: New client connected from 172.18.0.8:34960 as mqttjs_993d93b9 (p2, c1, k60).
+1765497351: New connection from 172.18.0.10:56498 on port 1883.
+1765497351: New client connected from 172.18.0.10:56498 as time_server_01 (p2, c1, k60).
+1765497353: New connection from 172.18.0.11:50658 on port 1883.
+1765497353: New connection from 172.18.0.12:40728 on port 1883.
+1765497353: New client connected from 172.18.0.12:40728 as pub_sensor-005_bf3 (p2, c1, k60).
+1765497353: New client connected from 172.18.0.11:50658 as pub_sensor-002_009 (p2, c1, k60).
+1765497353: New connection from 172.18.0.14:57510 on port 1883.
+1765497353: New client connected from 172.18.0.14:57510 as pub_sensor-003_6bc (p2, c1, k60).
+1765497353: New connection from 172.18.0.13:54404 on port 1883.
+1765497353: New client connected from 172.18.0.13:54404 as pub_sensor-004_beb (p2, c1, k60).
+1765497353: New connection from 172.18.0.15:41374 on port 1883.
+1765497353: New client connected from 172.18.0.15:41374 as pub_sensor-001_346 (p2, c1, k60).
+1765497392: New client connected from ::ffff:172.18.0.1:55922 as utp_ops_24da2f (p2, c1, k60).
+1765498447: Client utp_ops_24da2f closed its connection.
+1765544549: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765546349: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765547362: New client connected from ::ffff:172.18.0.1:58972 as utp_ops_33621d (p2, c1, k60).
+1765548150: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765549951: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765551751: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765551790: Client pub_sensor-001_346 closed its connection.
+1765551790: Client mqttjs_993d93b9 closed its connection.
+1765551790: Client pub_sensor-005_bf3 closed its connection.
+1765551790: Client pub_sensor-002_009 closed its connection.
+1765551790: Client pub_sensor-004_beb closed its connection.
+1765551790: Client persistence_sub_ce7d30 closed its connection.
+1765551790: Client pub_sensor-003_6bc closed its connection.
+1765551790: Client mqttjs_94f8df9b disconnected: Broken pipe.
+1765551790: Client unicast_sensor-001_38aa61 closed its connection.
+1765551790: Client mqttjs_bc074b85 closed its connection.
+1765551793: Client time_server_01 closed its connection.
+1765551794: mosquitto version 2.0.22 terminating
+1765551794: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765551794: Client utp_ops_33621d closed its connection.
+1765552355: mosquitto version 2.0.22 starting
+1765552355: Config loaded from /mosquitto/config/mosquitto.conf.
+1765552355: Opening ipv4 listen socket on port 1883.
+1765552355: Opening ipv6 listen socket on port 1883.
+1765552355: Opening websockets listen socket on port 9001.
+1765552355: mosquitto version 2.0.22 running
+1765552356: New client connected from ::ffff:172.18.0.1:36984 as utp_ops_33621d (p2, c1, k60).
+1765552358: New connection from 172.18.0.3:47628 on port 1883.
+1765552358: New client connected from 172.18.0.3:47628 as time_server_01 (p2, c1, k60).
+1765552360: New connection from 172.18.0.4:46068 on port 1883.
+1765552360: New client connected from 172.18.0.4:46068 as pub_sensor-002_706 (p2, c1, k60).
+1765552360: New connection from 172.18.0.6:46972 on port 1883.
+1765552360: New client connected from 172.18.0.6:46972 as pub_sensor-001_322 (p2, c1, k60).
+1765552360: New connection from 172.18.0.5:54774 on port 1883.
+1765552360: New client connected from 172.18.0.5:54774 as pub_sensor-003_eee (p2, c1, k60).
+1765552400: Client utp_ops_33621d closed its connection.
+1765552612: New connection from 172.18.0.7:56430 on port 1883.
+1765552612: New client connected from 172.18.0.7:56430 as pub_sensor-004_5df (p2, c1, k60).
+1765553164: Client pub_sensor-004_5df closed its connection.
+1765553168: Client pub_sensor-001_322 closed its connection.
+1765553168: Client pub_sensor-003_eee closed its connection.
+1765553168: Client pub_sensor-002_706 closed its connection.
+1765554156: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765554569: Client time_server_01 closed its connection.
+1765554570: mosquitto version 2.0.22 terminating
+1765554570: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765554641: mosquitto version 2.0.22 starting
+1765554641: Config loaded from /mosquitto/config/mosquitto.conf.
+1765554641: Opening ipv4 listen socket on port 1883.
+1765554641: Opening ipv6 listen socket on port 1883.
+1765554641: Opening websockets listen socket on port 9001.
+1765554641: mosquitto version 2.0.22 running
+1765554643: New connection from 172.18.0.3:39144 on port 1883.
+1765554643: New client connected from 172.18.0.3:39144 as time_server_01 (p2, c1, k60).
+1765554644: New connection from 172.18.0.5:50126 on port 1883.
+1765554644: New client connected from 172.18.0.5:50126 as pub_sensor-002_b9f (p2, c1, k60).
+1765554644: New connection from 172.18.0.6:44518 on port 1883.
+1765554644: New client connected from 172.18.0.6:44518 as pub_sensor-003_470 (p2, c1, k60).
+1765554644: New connection from 172.18.0.4:41082 on port 1883.
+1765554644: New client connected from 172.18.0.4:41082 as pub_sensor-001_e81 (p2, c1, k60).
+1765554811: New connection from 172.18.0.7:59476 on port 1883.
+1765554811: New client connected from 172.18.0.7:59476 as pub_sensor-004_4ad (p2, c1, k60).
+1765555320: Client pub_sensor-002_b9f closed its connection.
+1765555501: New connection from 172.18.0.5:37270 on port 1883.
+1765555501: New client connected from 172.18.0.5:37270 as pub_sensor-005_794 (p2, c1, k60).
+1765556442: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765556543: Client pub_sensor-001_e81 closed its connection.
+1765556543: Client pub_sensor-003_470 closed its connection.
+1765556545: Client time_server_01 closed its connection.
+1765556545: mosquitto version 2.0.22 terminating
+1765556545: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765556718: mosquitto version 2.0.22 starting
+1765556718: Config loaded from /mosquitto/config/mosquitto.conf.
+1765556718: Opening ipv4 listen socket on port 1883.
+1765556718: Opening ipv6 listen socket on port 1883.
+1765556718: Opening websockets listen socket on port 9001.
+1765556718: mosquitto version 2.0.22 running
+1765556720: New connection from 172.18.0.3:46720 on port 1883.
+1765556720: New client connected from 172.18.0.3:46720 as time_server_01 (p2, c1, k60).
+1765556721: New connection from 172.18.0.6:60490 on port 1883.
+1765556721: New client connected from 172.18.0.6:60490 as pub_sensor-002_290 (p2, c1, k60).
+1765556721: New connection from 172.18.0.4:33598 on port 1883.
+1765556721: New client connected from 172.18.0.4:33598 as pub_sensor-003_3e3 (p2, c1, k60).
+1765556721: New connection from 172.18.0.5:50500 on port 1883.
+1765556721: New client connected from 172.18.0.5:50500 as pub_sensor-001_d59 (p2, c1, k60).
+1765556759: New connection from 172.18.0.7:33630 on port 1883.
+1765556759: New client connected from 172.18.0.7:33630 as pub_sensor-004_578 (p2, c1, k60).
+1765556828: New connection from 172.18.0.8:59712 on port 1883.
+1765556828: New client connected from 172.18.0.8:59712 as pub_sensor-005_3fd (p2, c1, k60).
+1765556921: Client pub_sensor-002_290 closed its connection.
+1765557028: New connection from 172.18.0.6:46892 on port 1883.
+1765557028: New client connected from 172.18.0.6:46892 as pub_sensor-002_ec2 (p2, c1, k60).
+1765558519: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765560021: Client pub_sensor-002_ec2 closed its connection.
+1765560021: Client pub_sensor-001_d59 closed its connection.
+1765560021: Client pub_sensor-003_3e3 closed its connection.
+1765560022: Client time_server_01 closed its connection.
+1765560023: Client pub_sensor-004_578 closed its connection.
+1765560023: mosquitto version 2.0.22 terminating
+1765560023: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765560083: mosquitto version 2.0.22 starting
+1765560083: Config loaded from /mosquitto/config/mosquitto.conf.
+1765560083: Opening ipv4 listen socket on port 1883.
+1765560083: Opening ipv6 listen socket on port 1883.
+1765560083: Opening websockets listen socket on port 9001.
+1765560083: mosquitto version 2.0.22 running
+1765560085: New connection from 172.18.0.3:44638 on port 1883.
+1765560085: New client connected from 172.18.0.3:44638 as time_server_01 (p2, c1, k60).
+1765560086: New connection from 172.18.0.5:48694 on port 1883.
+1765560086: New connection from 172.18.0.4:56096 on port 1883.
+1765560086: New client connected from 172.18.0.4:56096 as pub_sensor-001_f9a (p2, c1, k60).
+1765560086: New client connected from 172.18.0.5:48694 as pub_sensor-002_e68 (p2, c1, k60).
+1765560086: New connection from 172.18.0.6:60386 on port 1883.
+1765560086: New client connected from 172.18.0.6:60386 as pub_sensor-004_3f0 (p2, c1, k60).
+1765560087: New connection from 172.18.0.8:46136 on port 1883.
+1765560087: New client connected from 172.18.0.8:46136 as pub_sensor-003_53f (p2, c1, k60).
+1765560087: New connection from 172.18.0.7:40588 on port 1883.
+1765560087: New client connected from 172.18.0.7:40588 as pub_sensor-005_af5 (p2, c1, k60).
+1765561616: Client pub_sensor-002_e68 closed its connection.
+1765561616: Client pub_sensor-001_f9a closed its connection.
+1765561616: Client pub_sensor-005_af5 closed its connection.
+1765561616: Client pub_sensor-003_53f closed its connection.
+1765561616: Client pub_sensor-004_3f0 closed its connection.
+1765561618: Client time_server_01 closed its connection.
+1765561619: mosquitto version 2.0.22 terminating
+1765561619: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765561807: mosquitto version 2.0.22 starting
+1765561807: Config loaded from /mosquitto/config/mosquitto.conf.
+1765561807: Opening ipv4 listen socket on port 1883.
+1765561807: Opening ipv6 listen socket on port 1883.
+1765561807: Opening websockets listen socket on port 9001.
+1765561807: mosquitto version 2.0.22 running
+1765561809: New connection from 172.18.0.3:53942 on port 1883.
+1765561809: New client connected from 172.18.0.3:53942 as time_server_01 (p2, c1, k60).
+1765561810: New connection from 172.18.0.4:44626 on port 1883.
+1765561811: New client connected from 172.18.0.4:44626 as pub_sensor-002_6e1 (p2, c1, k60).
+1765561811: New connection from 172.18.0.6:47074 on port 1883.
+1765561811: New client connected from 172.18.0.6:47074 as pub_sensor-001_a80 (p2, c1, k60).
+1765561811: New connection from 172.18.0.5:41576 on port 1883.
+1765561811: New connection from 172.18.0.7:41514 on port 1883.
+1765561811: New client connected from 172.18.0.5:41576 as pub_sensor-005_260 (p2, c1, k60).
+1765561811: New client connected from 172.18.0.7:41514 as pub_sensor-003_065 (p2, c1, k60).
+1765561811: New connection from 172.18.0.8:46588 on port 1883.
+1765561811: New client connected from 172.18.0.8:46588 as pub_sensor-004_a78 (p2, c1, k60).
+1765561909: Client pub_sensor-002_6e1 closed its connection.
+1765562093: New connection from 172.18.0.4:55992 on port 1883.
+1765562093: New client connected from 172.18.0.4:55992 as pub_sensor-002_6c4 (p2, c1, k60).
+1765562340: Client pub_sensor-002_6c4 closed its connection.
+1765562349: Client pub_sensor-004_a78 closed its connection.
+1765562349: Client pub_sensor-005_260 closed its connection.
+1765562349: Client pub_sensor-003_065 closed its connection.
+1765562349: Client pub_sensor-001_a80 closed its connection.
+1765562351: Client time_server_01 closed its connection.
+1765562352: mosquitto version 2.0.22 terminating
+1765562352: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765562379: mosquitto version 2.0.22 starting
+1765562379: Config loaded from /mosquitto/config/mosquitto.conf.
+1765562379: Opening ipv4 listen socket on port 1883.
+1765562379: Opening ipv6 listen socket on port 1883.
+1765562379: Opening websockets listen socket on port 9001.
+1765562379: mosquitto version 2.0.22 running
+1765562380: New connection from 172.18.0.3:53608 on port 1883.
+1765562380: New client connected from 172.18.0.3:53608 as time_server_01 (p2, c1, k60).
+1765562427: New connection from 172.18.0.4:45996 on port 1883.
+1765562427: New client connected from 172.18.0.4:45996 as pub_sensor-001_8a3 (p2, c1, k60).
+1765562427: New connection from 172.18.0.6:41402 on port 1883.
+1765562427: New client connected from 172.18.0.6:41402 as pub_sensor-004_478 (p2, c1, k60).
+1765562427: New connection from 172.18.0.7:39068 on port 1883.
+1765562427: New client connected from 172.18.0.7:39068 as pub_sensor-005_7fe (p2, c1, k60).
+1765562427: New connection from 172.18.0.5:38090 on port 1883.
+1765562427: New client connected from 172.18.0.5:38090 as pub_sensor-003_2ee (p2, c1, k60).
+1765562427: New connection from 172.18.0.8:44494 on port 1883.
+1765562427: New client connected from 172.18.0.8:44494 as pub_sensor-002_e5f (p2, c1, k60).
+1765564180: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765565073: Client pub_sensor-002_e5f closed its connection.
+1765565073: Client pub_sensor-001_8a3 closed its connection.
+1765565073: Client pub_sensor-004_478 closed its connection.
+1765565073: Client pub_sensor-003_2ee closed its connection.
+1765565073: Client pub_sensor-005_7fe closed its connection.
+1765565075: Client time_server_01 closed its connection.
+1765565077: mosquitto version 2.0.22 terminating
+1765565077: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765565138: mosquitto version 2.0.22 starting
+1765565138: Config loaded from /mosquitto/config/mosquitto.conf.
+1765565138: Opening ipv4 listen socket on port 1883.
+1765565138: Opening ipv6 listen socket on port 1883.
+1765565138: Opening websockets listen socket on port 9001.
+1765565138: mosquitto version 2.0.22 running
+1765565139: New connection from 172.18.0.3:56458 on port 1883.
+1765565139: New client connected from 172.18.0.3:56458 as time_server_01 (p2, c1, k60).
+1765565176: New connection from 172.18.0.4:41922 on port 1883.
+1765565176: New client connected from 172.18.0.4:41922 as pub_sensor-005_a0b (p2, c1, k60).
+1765565176: New connection from 172.18.0.6:54736 on port 1883.
+1765565176: New client connected from 172.18.0.6:54736 as pub_sensor-002_393 (p2, c1, k60).
+1765565176: New connection from 172.18.0.5:59876 on port 1883.
+1765565176: New client connected from 172.18.0.5:59876 as pub_sensor-003_7f5 (p2, c1, k60).
+1765565176: New connection from 172.18.0.7:41456 on port 1883.
+1765565176: New client connected from 172.18.0.7:41456 as pub_sensor-001_ba9 (p2, c1, k60).
+1765565176: New connection from 172.18.0.8:34436 on port 1883.
+1765565176: New client connected from 172.18.0.8:34436 as pub_sensor-004_c51 (p2, c1, k60).
+1765565571: Client pub_sensor-003_7f5 closed its connection.
+1765565571: Client pub_sensor-005_a0b closed its connection.
+1765565571: Client pub_sensor-002_393 closed its connection.
+1765565571: Client pub_sensor-004_c51 closed its connection.
+1765565571: Client pub_sensor-001_ba9 closed its connection.
+1765565574: Client time_server_01 closed its connection.
+1765565574: mosquitto version 2.0.22 terminating
+1765565574: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765565594: mosquitto version 2.0.22 starting
+1765565594: Config loaded from /mosquitto/config/mosquitto.conf.
+1765565594: Opening ipv4 listen socket on port 1883.
+1765565594: Opening ipv6 listen socket on port 1883.
+1765565594: Opening websockets listen socket on port 9001.
+1765565594: mosquitto version 2.0.22 running
+1765565595: New connection from 172.18.0.3:44030 on port 1883.
+1765565595: New client connected from 172.18.0.3:44030 as time_server_01 (p2, c1, k60).
+1765565618: New connection from 172.18.0.4:56158 on port 1883.
+1765565618: New client connected from 172.18.0.4:56158 as pub_sensor-003_a89 (p2, c1, k60).
+1765565618: New connection from 172.18.0.5:39128 on port 1883.
+1765565618: New client connected from 172.18.0.5:39128 as pub_sensor-002_76e (p2, c1, k60).
+1765565619: New connection from 172.18.0.8:52652 on port 1883.
+1765565619: New connection from 172.18.0.6:52904 on port 1883.
+1765565619: New client connected from 172.18.0.8:52652 as pub_sensor-004_c10 (p2, c1, k60).
+1765565619: New client connected from 172.18.0.6:52904 as pub_sensor-001_5ad (p2, c1, k60).
+1765565619: New connection from 172.18.0.7:50754 on port 1883.
+1765565619: New client connected from 172.18.0.7:50754 as pub_sensor-005_ebe (p2, c1, k60).
+1765567129: Client pub_sensor-005_ebe closed its connection.
+1765567129: Client pub_sensor-001_5ad closed its connection.
+1765567129: Client pub_sensor-003_a89 closed its connection.
+1765567129: Client pub_sensor-004_c10 closed its connection.
+1765567129: Client pub_sensor-002_76e closed its connection.
+1765567131: Client time_server_01 closed its connection.
+1765567132: mosquitto version 2.0.22 terminating
+1765567132: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765567187: mosquitto version 2.0.22 starting
+1765567187: Config loaded from /mosquitto/config/mosquitto.conf.
+1765567187: Opening ipv4 listen socket on port 1883.
+1765567187: Opening ipv6 listen socket on port 1883.
+1765567187: Opening websockets listen socket on port 9001.
+1765567187: mosquitto version 2.0.22 running
+1765567189: New connection from 172.18.0.3:42896 on port 1883.
+1765567189: New client connected from 172.18.0.3:42896 as time_server_01 (p2, c1, k60).
+1765567207: New connection from 172.18.0.4:34938 on port 1883.
+1765567208: New connection from 172.18.0.5:59640 on port 1883.
+1765567208: New client connected from 172.18.0.5:59640 as pub_sensor-001_37f (p2, c1, k60).
+1765567208: New client connected from 172.18.0.4:34938 as pub_sensor-002_77f (p2, c1, k60).
+1765567208: New connection from 172.18.0.6:48406 on port 1883.
+1765567208: New client connected from 172.18.0.6:48406 as pub_sensor-004_792 (p2, c1, k60).
+1765567208: New connection from 172.18.0.7:51096 on port 1883.
+1765567208: New client connected from 172.18.0.7:51096 as pub_sensor-005_f8b (p2, c1, k60).
+1765567208: New connection from 172.18.0.8:39928 on port 1883.
+1765567208: New client connected from 172.18.0.8:39928 as pub_sensor-003_528 (p2, c1, k60).
+1765570857: mosquitto version 2.0.22 starting
+1765570857: Config loaded from /mosquitto/config/mosquitto.conf.
+1765570857: Opening ipv4 listen socket on port 1883.
+1765570857: Opening ipv6 listen socket on port 1883.
+1765570857: Opening websockets listen socket on port 9001.
+1765570857: mosquitto version 2.0.22 running
+1765570858: New connection from 172.18.0.6:42370 on port 1883.
+1765570858: New connection from 172.18.0.5:35608 on port 1883.
+1765570858: New connection from 172.18.0.4:54350 on port 1883.
+1765570858: New client connected from 172.18.0.6:42370 as pub_sensor-005_dd0 (p2, c1, k60).
+1765570858: New client connected from 172.18.0.5:35608 as pub_sensor-004_88c (p2, c1, k60).
+1765570858: New connection from 172.18.0.2:38912 on port 1883.
+1765570858: New client connected from 172.18.0.4:54350 as pub_sensor-002_91c (p2, c1, k60).
+1765570858: New client connected from 172.18.0.2:38912 as pub_sensor-001_77c (p2, c1, k60).
+1765570858: New connection from 172.18.0.3:52566 on port 1883.
+1765570858: New client connected from 172.18.0.3:52566 as pub_sensor-003_bdd (p2, c1, k60).
+1765570858: New connection from 172.18.0.7:43082 on port 1883.
+1765570859: New client connected from 172.18.0.7:43082 as time_server_01 (p2, c1, k60).
+1765571984: Client pub_sensor-004_88c closed its connection.
+1765571985: Client pub_sensor-005_dd0 closed its connection.
+1765571985: Client pub_sensor-003_bdd closed its connection.
+1765571985: Client pub_sensor-001_77c closed its connection.
+1765571985: Client pub_sensor-002_91c closed its connection.
+1765571987: Client time_server_01 closed its connection.
+1765571987: mosquitto version 2.0.22 terminating
+1765571987: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765572236: mosquitto version 2.0.22 starting
+1765572236: Config loaded from /mosquitto/config/mosquitto.conf.
+1765572236: Opening ipv4 listen socket on port 1883.
+1765572236: Opening ipv6 listen socket on port 1883.
+1765572236: Opening websockets listen socket on port 9001.
+1765572236: mosquitto version 2.0.22 running
+1765572238: New connection from 172.18.0.3:46588 on port 1883.
+1765572238: New client connected from 172.18.0.3:46588 as time_server_01 (p2, c1, k60).
+1765572266: New connection from 172.18.0.5:55116 on port 1883.
+1765572266: New connection from 172.18.0.4:53398 on port 1883.
+1765572266: New client connected from 172.18.0.4:53398 as pub_sensor-001_fa0 (p2, c1, k60).
+1765572266: New client connected from 172.18.0.5:55116 as pub_sensor-003_128 (p2, c1, k60).
+1765572266: New connection from 172.18.0.6:48694 on port 1883.
+1765572266: New client connected from 172.18.0.6:48694 as pub_sensor-005_252 (p2, c1, k60).
+1765572266: New connection from 172.18.0.7:42014 on port 1883.
+1765572266: New client connected from 172.18.0.7:42014 as pub_sensor-004_676 (p2, c1, k60).
+1765572266: New connection from 172.18.0.8:34668 on port 1883.
+1765572266: New client connected from 172.18.0.8:34668 as pub_sensor-002_496 (p2, c1, k60).
+1765574036: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765575837: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765575998: Client pub_sensor-005_252 closed its connection.
+1765575998: Client pub_sensor-002_496 closed its connection.
+1765575998: Client pub_sensor-004_676 closed its connection.
+1765575998: Client pub_sensor-001_fa0 closed its connection.
+1765575998: Client pub_sensor-003_128 closed its connection.
+1765576001: Client time_server_01 closed its connection.
+1765576002: mosquitto version 2.0.22 terminating
+1765576002: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765576105: mosquitto version 2.0.22 starting
+1765576105: Config loaded from /mosquitto/config/mosquitto.conf.
+1765576105: Opening ipv4 listen socket on port 1883.
+1765576105: Opening ipv6 listen socket on port 1883.
+1765576105: Opening websockets listen socket on port 9001.
+1765576105: mosquitto version 2.0.22 running
+1765576110: New connection from 172.18.0.6:48662 on port 1883.
+1765576110: New client connected from 172.18.0.6:48662 as mqttjs_eba3e071 (p2, c1, k60).
+1765576110: New connection from 172.18.0.4:58176 on port 1883.
+1765576110: New client connected from 172.18.0.4:58176 as persistence_sub_cf1fe3 (p2, c1, k60).
+1765576111: New connection from 172.18.0.5:44422 on port 1883.
+1765576111: New client connected from 172.18.0.5:44422 as mqttjs_63cc5fa3 (p2, c1, k60).
+1765576111: New connection from 172.18.0.7:48586 on port 1883.
+1765576111: New client connected from 172.18.0.7:48586 as mqttjs_ae46e009 (p2, c1, k60).
+1765576111: New connection from 172.18.0.8:34488 on port 1883.
+1765576111: New client connected from 172.18.0.8:34488 as time_server_01 (p2, c1, k60).
+1765576112: New connection from 172.18.0.9:34714 on port 1883.
+1765576112: New client connected from 172.18.0.9:34714 as unicast_sensor-001_5c3330 (p2, c1, k60).
+1765576113: New connection from 172.18.0.11:51042 on port 1883.
+1765576113: New client connected from 172.18.0.11:51042 as pub_sensor-004_1a2 (p2, c1, k60).
+1765576113: New connection from 172.18.0.12:46770 on port 1883.
+1765576113: New client connected from 172.18.0.12:46770 as pub_sensor-001_283 (p2, c1, k60).
+1765576113: New connection from 172.18.0.14:53982 on port 1883.
+1765576113: New client connected from 172.18.0.14:53982 as pub_sensor-005_049 (p2, c1, k60).
+1765576113: New connection from 172.18.0.15:50670 on port 1883.
+1765576113: New client connected from 172.18.0.15:50670 as pub_sensor-003_6a4 (p2, c1, k60).
+1765576113: New connection from 172.18.0.13:59038 on port 1883.
+1765576113: New client connected from 172.18.0.13:59038 as pub_sensor-002_605 (p2, c1, k60).
+1765576463: Client pub_sensor-002_605 closed its connection.
+1765576463: Client pub_sensor-001_283 closed its connection.
+1765576463: Client pub_sensor-003_6a4 closed its connection.
+1765576624: Client unicast_sensor-001_5c3330 closed its connection.
+1765576624: Client persistence_sub_cf1fe3 closed its connection.
+1765576624: Client mqttjs_ae46e009 closed its connection.
+1765576624: Client pub_sensor-005_049 closed its connection.
+1765576624: Client mqttjs_63cc5fa3 closed its connection.
+1765576624: Client pub_sensor-004_1a2 closed its connection.
+1765576624: Client mqttjs_eba3e071 closed its connection.
+1765576628: Client time_server_01 closed its connection.
+1765576629: mosquitto version 2.0.22 terminating
+1765576629: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765576798: mosquitto version 2.0.22 starting
+1765576798: Config loaded from /mosquitto/config/mosquitto.conf.
+1765576798: Opening ipv4 listen socket on port 1883.
+1765576798: Opening ipv6 listen socket on port 1883.
+1765576798: Opening websockets listen socket on port 9001.
+1765576798: mosquitto version 2.0.22 running
+1765576804: New connection from 172.18.0.4:42232 on port 1883.
+1765576804: New client connected from 172.18.0.4:42232 as mqttjs_594cb1f9 (p2, c1, k60).
+1765576804: New connection from 172.18.0.8:44594 on port 1883.
+1765576804: New client connected from 172.18.0.8:44594 as unicast_sensor-001_36f877 (p2, c1, k60).
+1765576804: New connection from 172.18.0.10:49856 on port 1883.
+1765576804: New connection from 172.18.0.6:40668 on port 1883.
+1765576805: New client connected from 172.18.0.6:40668 as persistence_sub_8ea887 (p2, c1, k60).
+1765576805: New client connected from 172.18.0.10:49856 as mqttjs_2e77a07a (p2, c1, k60).
+1765576805: New connection from 172.18.0.5:43462 on port 1883.
+1765576805: New connection from 172.18.0.7:37298 on port 1883.
+1765576805: New client connected from 172.18.0.5:43462 as time_server_01 (p2, c1, k60).
+1765576805: New client connected from 172.18.0.7:37298 as mqttjs_b2390297 (p2, c1, k60).
+1765576806: New connection from 172.18.0.11:33068 on port 1883.
+1765576806: New client connected from 172.18.0.11:33068 as pub_sensor-003_b48 (p2, c1, k60).
+1765576806: New connection from 172.18.0.14:58194 on port 1883.
+1765576806: New client connected from 172.18.0.14:58194 as pub_sensor-001_d61 (p2, c1, k60).
+1765576806: New connection from 172.18.0.13:47910 on port 1883.
+1765576806: New client connected from 172.18.0.13:47910 as pub_sensor-005_ea0 (p2, c1, k60).
+1765576806: New connection from 172.18.0.12:44912 on port 1883.
+1765576806: New client connected from 172.18.0.12:44912 as pub_sensor-004_ee4 (p2, c1, k60).
+1765576806: New connection from 172.18.0.15:48724 on port 1883.
+1765576806: New client connected from 172.18.0.15:48724 as pub_sensor-002_c50 (p2, c1, k60).
+1765577092: Client pub_sensor-002_c50 closed its connection.
+1765577092: Client pub_sensor-001_d61 closed its connection.
+1765577092: Client pub_sensor-003_b48 closed its connection.
+1765577932: Client mqttjs_b2390297 closed its connection.
+1765577932: Client mqttjs_594cb1f9 closed its connection.
+1765577932: Client pub_sensor-004_ee4 closed its connection.
+1765577932: Client persistence_sub_8ea887 closed its connection.
+1765577932: Client mqttjs_2e77a07a closed its connection.
+1765577932: Client pub_sensor-005_ea0 closed its connection.
+1765577932: Client unicast_sensor-001_36f877 closed its connection.
+1765577934: Client time_server_01 closed its connection.
+1765577934: mosquitto version 2.0.22 terminating
+1765577934: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765579206: mosquitto version 2.0.22 starting
+1765579206: Config loaded from /mosquitto/config/mosquitto.conf.
+1765579206: Opening ipv4 listen socket on port 1883.
+1765579206: Opening ipv6 listen socket on port 1883.
+1765579206: Opening websockets listen socket on port 9001.
+1765579206: mosquitto version 2.0.22 running
+1765579210: New connection from 172.18.0.4:54576 on port 1883.
+1765579210: New client connected from 172.18.0.4:54576 as mqttjs_ef0eae53 (p2, c1, k60).
+1765579211: New connection from 172.18.0.5:46776 on port 1883.
+1765579211: New client connected from 172.18.0.5:46776 as time_server_01 (p2, c1, k60).
+1765579211: New connection from 172.18.0.6:35720 on port 1883.
+1765579211: New client connected from 172.18.0.6:35720 as mqttjs_a989c1b6 (p2, c1, k60).
+1765579211: New connection from 172.18.0.7:49964 on port 1883.
+1765579211: New client connected from 172.18.0.7:49964 as mqttjs_a360d840 (p2, c1, k60).
+1765579211: New connection from 172.18.0.9:40916 on port 1883.
+1765579212: New client connected from 172.18.0.9:40916 as unicast_sensor-001_5d81e8 (p2, c1, k60).
+1765579212: New connection from 172.18.0.10:60944 on port 1883.
+1765579212: New client connected from 172.18.0.10:60944 as persistence_sub_f03741 (p2, c1, k60).
+1765579212: New connection from 172.18.0.11:39220 on port 1883.
+1765579213: New client connected from 172.18.0.11:39220 as pub_sensor-004_ef1 (p2, c1, k60).
+1765579213: New connection from 172.18.0.13:58994 on port 1883.
+1765579213: New client connected from 172.18.0.13:58994 as pub_sensor-001_e7d (p2, c1, k60).
+1765579213: New connection from 172.18.0.15:58242 on port 1883.
+1765579213: New client connected from 172.18.0.15:58242 as pub_sensor-005_8b7 (p2, c1, k60).
+1765579213: New connection from 172.18.0.12:50550 on port 1883.
+1765579213: New client connected from 172.18.0.12:50550 as pub_sensor-003_72b (p2, c1, k60).
+1765579213: New connection from 172.18.0.14:50374 on port 1883.
+1765579213: New client connected from 172.18.0.14:50374 as pub_sensor-002_f03 (p2, c1, k60).
+1765579305: Client pub_sensor-001_e7d closed its connection.
+1765579305: Client pub_sensor-003_72b closed its connection.
+1765579305: Client pub_sensor-002_f03 closed its connection.
+1765581006: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765587546: New client connected from ::ffff:172.18.0.1:56670 as utp_ops_a5fdcd (p2, c1, k60).
+1765587636: Client utp_ops_a5fdcd closed its connection.
+1765587700: New client connected from ::ffff:172.18.0.1:39362 as utp_ops_a5fdcd (p2, c1, k60).
+1765587710: Client utp_ops_a5fdcd closed its connection.
+1765587711: New client connected from ::ffff:172.18.0.1:36004 as utp_ops_7289e6 (p2, c1, k60).
+1765587801: Client utp_ops_7289e6 closed its connection.
+1765587858: New client connected from ::ffff:172.18.0.1:58234 as utp_ops_7289e6 (p2, c1, k60).
+1765587948: Client utp_ops_7289e6 closed its connection.
+1765588007: New client connected from ::ffff:172.18.0.1:44692 as utp_ops_7289e6 (p2, c1, k60).
+1765588097: Client utp_ops_7289e6 closed its connection.
+1765588235: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765588796: Client persistence_sub_f03741 closed its connection.
+1765588796: Client mqttjs_ef0eae53 closed its connection.
+1765588796: Client mqttjs_a989c1b6 closed its connection.
+1765588796: Client pub_sensor-005_8b7 closed its connection.
+1765588796: Client unicast_sensor-001_5d81e8 closed its connection.
+1765588796: Client mqttjs_a360d840 closed its connection.
+1765588796: Client pub_sensor-004_ef1 closed its connection.
+1765588799: Client time_server_01 closed its connection.
+1765588800: mosquitto version 2.0.22 terminating
+1765588800: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1765588929: mosquitto version 2.0.22 starting
+1765588929: Config loaded from /mosquitto/config/mosquitto.conf.
+1765588929: Opening ipv4 listen socket on port 1883.
+1765588929: Opening ipv6 listen socket on port 1883.
+1765588929: Opening websockets listen socket on port 9001.
+1765588929: mosquitto version 2.0.22 running
+1765588933: New connection from 172.18.0.4:45962 on port 1883.
+1765588933: New client connected from 172.18.0.4:45962 as mqttjs_c3572caf (p2, c1, k60).
+1765588933: New connection from 172.18.0.10:60850 on port 1883.
+1765588933: New client connected from 172.18.0.10:60850 as mqttjs_0b48d322 (p2, c1, k60).
+1765588933: New connection from 172.18.0.9:52154 on port 1883.
+1765588933: New client connected from 172.18.0.9:52154 as persistence_sub_7752fe (p2, c1, k60).
+1765588934: New connection from 172.18.0.5:52074 on port 1883.
+1765588934: New client connected from 172.18.0.5:52074 as time_server_01 (p2, c1, k60).
+1765588934: New connection from 172.18.0.8:47306 on port 1883.
+1765588934: New client connected from 172.18.0.8:47306 as unicast_sensor-001_e5318d (p2, c1, k60).
+1765588934: New connection from 172.18.0.7:33430 on port 1883.
+1765588934: New client connected from 172.18.0.7:33430 as mqttjs_a2971d50 (p2, c1, k60).
+1765588934: New connection from 172.18.0.11:55214 on port 1883.
+1765588934: New client connected from 172.18.0.11:55214 as pub_sensor-005_ad4 (p2, c1, k60).
+1765588934: New connection from 172.18.0.12:59952 on port 1883.
+1765588934: New client connected from 172.18.0.12:59952 as pub_sensor-004_bef (p2, c1, k60).
+1765588935: New connection from 172.18.0.13:59476 on port 1883.
+1765588935: New client connected from 172.18.0.13:59476 as pub_sensor-001_8ff (p2, c1, k60).
+1765588935: New connection from 172.18.0.14:51000 on port 1883.
+1765588935: New client connected from 172.18.0.14:51000 as pub_sensor-003_6a7 (p2, c1, k60).
+1765588935: New connection from 172.18.0.15:43146 on port 1883.
+1765588935: New client connected from 172.18.0.15:43146 as pub_sensor-002_a9b (p2, c1, k60).
+1765593355: mosquitto version 2.0.22 starting
+1765593355: Config loaded from /mosquitto/config/mosquitto.conf.
+1765593355: Opening ipv4 listen socket on port 1883.
+1765593355: Opening ipv6 listen socket on port 1883.
+1765593355: Opening websockets listen socket on port 9001.
+1765593355: mosquitto version 2.0.22 running
+1765593363: New connection from 172.18.0.5:49978 on port 1883.
+1765593363: New connection from 172.18.0.4:40574 on port 1883.
+1765593363: New client connected from 172.18.0.4:40574 as mqttjs_de75da91 (p2, c1, k60).
+1765593363: New client connected from 172.18.0.5:49978 as mqttjs_402390c4 (p2, c1, k60).
+1765593363: New connection from 172.18.0.9:52270 on port 1883.
+1765593363: New connection from 172.18.0.7:50274 on port 1883.
+1765593363: New client connected from 172.18.0.9:52270 as time_server_01 (p2, c1, k60).
+1765593363: New client connected from 172.18.0.7:50274 as mqttjs_6efa3d63 (p2, c1, k60).
+1765593364: New connection from 172.18.0.6:45084 on port 1883.
+1765593364: New client connected from 172.18.0.6:45084 as unicast_sensor-001_c68943 (p2, c1, k60).
+1765593364: New connection from 172.18.0.8:51740 on port 1883.
+1765593364: New client connected from 172.18.0.8:51740 as persistence_sub_06dc26 (p2, c1, k60).
+1765593365: New connection from 172.18.0.11:46208 on port 1883.
+1765593365: New client connected from 172.18.0.11:46208 as pub_sensor-005_cb7 (p2, c1, k60).
+1765593365: New connection from 172.18.0.12:56204 on port 1883.
+1765593365: New client connected from 172.18.0.12:56204 as pub_sensor-002_7d1 (p2, c1, k60).
+1765593365: New connection from 172.18.0.14:57326 on port 1883.
+1765593365: New client connected from 172.18.0.14:57326 as pub_sensor-003_23f (p2, c1, k60).
+1765593365: New connection from 172.18.0.13:55688 on port 1883.
+1765593365: New connection from 172.18.0.15:58578 on port 1883.
+1765593366: New client connected from 172.18.0.13:55688 as pub_sensor-001_007 (p2, c1, k60).
+1765593366: New client connected from 172.18.0.15:58578 as pub_sensor-004_7bc (p2, c1, k60).

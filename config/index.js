@@ -42,7 +42,9 @@ module.exports = {
     /** Tópico para que el coordinador publique el estado actual del recurso (coordinator -> web-monitor) */
     mutex_status: 'utp/sistemas_distribuidos/grupo1/mutex/status',
 
-    // --- NUEVOS TÓPICOS PARA ELECCIÓN DE LÍDER ---
+    gossip: (deviceId) => `sensors/${deviceId}/gossip`,
+
+    // --- TÓPICOS PARA ELECCIÓN DE LÍDER ---
     election: {
       /** Tópico para mensajes de heartbeat (PING/PONG) */
       heartbeat: 'utp/sistemas_distribuidos/grupo1/election/heartbeat',
@@ -52,6 +54,18 @@ module.exports = {
 
       /** Tópico para anunciar al nuevo coordinador (VICTORY). Es un mensaje retenido. */
       coordinator: 'utp/sistemas_distribuidos/grupo1/election/coordinator',
-    }
+    },
+
+    // --- TÓPICOS PARA REPLICACIÓN CON QUÓRUM (MISIÓN 3) ---
+    replication: {
+      /** Tópico donde el coordinador propone una operación a todos los nodos */
+      propose: 'utp/sistemas_distribuidos/grupo1/replication/propose',
+
+      /** Tópico donde los nodos responden con ACK a una propuesta */
+      ack: 'utp/sistemas_distribuidos/grupo1/replication/ack',
+
+      /** Tópico donde el coordinador confirma una operación después de alcanzar quórum */
+      commit: 'utp/sistemas_distribuidos/grupo1/replication/commit',
+    }  
   },
 };

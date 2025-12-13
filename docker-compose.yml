@@ -64,14 +64,13 @@ services:
     container_name: publisher-1
     depends_on:
       - mqtt-broker
-      - time-server # Depende del servidor de tiempo
+      - time-server
     command: "node publisher/publisher.js"
     environment:
       - DEVICE_ID=sensor-001
       - PROCESS_ID=1
       - CLOCK_DRIFT_RATE=500
-      # --- NUEVO: Configuración de Elección ---
-      - PROCESS_PRIORITY=10 # El ID más bajo
+      - PROCESS_PRIORITY=10
       - ELECTION_PARTICIPANTS=sensor-001:10,sensor-002:20,sensor-003:30,sensor-004:40,sensor-005:50
       - TOTAL_NODES=5
     restart: on-failure
@@ -82,31 +81,30 @@ services:
     container_name: publisher-2
     depends_on:
       - mqtt-broker
-      - time-server # Depende del servidor de tiempo
+      - time-server
     command: "node publisher/publisher.js"
     environment:
       - DEVICE_ID=sensor-002
       - PROCESS_ID=2
       - CLOCK_DRIFT_RATE=500
-      # --- NUEVO: Configuración de Elección ---
-      - PROCESS_PRIORITY=20 # El ID más bajo      
+      - PROCESS_PRIORITY=20
       - ELECTION_PARTICIPANTS=sensor-001:10,sensor-002:20,sensor-003:30,sensor-004:40,sensor-005:50
       - TOTAL_NODES=5
     restart: on-failure
+
   # --- Servicio para el Publicador (Sensor 3) ---
   publisher-3:
     build: .
     container_name: publisher-3
     depends_on:
       - mqtt-broker
-      - time-server # Depende del servidor de tiempo
+      - time-server
     command: "node publisher/publisher.js"
     environment:
       - DEVICE_ID=sensor-003
       - PROCESS_ID=3
       - CLOCK_DRIFT_RATE=500
-      # --- NUEVO: Configuración de Elección ---
-      - PROCESS_PRIORITY=30 # El ID más bajo
+      - PROCESS_PRIORITY=30
       - ELECTION_PARTICIPANTS=sensor-001:10,sensor-002:20,sensor-003:30,sensor-004:40,sensor-005:50
       - TOTAL_NODES=5
     restart: on-failure
@@ -117,14 +115,13 @@ services:
     container_name: publisher-4
     depends_on:
       - mqtt-broker
-      - time-server # Depende del servidor de tiempo
+      - time-server
     command: "node publisher/publisher.js"
     environment:
       - DEVICE_ID=sensor-004
       - PROCESS_ID=4
       - CLOCK_DRIFT_RATE=500
-      # --- NUEVO: Configuración de Elección ---
-      - PROCESS_PRIORITY=40 #
+      - PROCESS_PRIORITY=40
       - ELECTION_PARTICIPANTS=sensor-001:10,sensor-002:20,sensor-003:30,sensor-004:40,sensor-005:50
       - TOTAL_NODES=5
     restart: on-failure
@@ -135,14 +132,13 @@ services:
     container_name: publisher-5
     depends_on:
       - mqtt-broker
-      - time-server # Depende del servidor de tiempo
+      - time-server
     command: "node publisher/publisher.js"
     environment:
       - DEVICE_ID=sensor-005
       - PROCESS_ID=5
       - CLOCK_DRIFT_RATE=500
-      # --- NUEVO: Configuración de Elección ---
-      - PROCESS_PRIORITY=50 # El "Bully" original (Líder natural)
+      - PROCESS_PRIORITY=50
       - ELECTION_PARTICIPANTS=sensor-001:10,sensor-002:20,sensor-003:30,sensor-004:40,sensor-005:50
       - TOTAL_NODES=5
     restart: on-failure
@@ -213,3 +209,7 @@ services:
 # --- Definición del volumen para InfluxDB ---
 volumes:
   influxdb_data:
+
+networks:
+  default:
+    name: mqtt-simulador_default
